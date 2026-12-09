@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- v0.3 wizard shell: MainActivity swaps one screen layout at a time
+     into this container (welcome / Health Connect / sign-in / home /
+     SAF fallback), so no screen ever crams more than one step. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/screenContainer"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent" />
