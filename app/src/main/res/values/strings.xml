@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Nutrition Bridge</string>
+
+    <!-- Common navigation -->
+    <string name="nav_next">次へ</string>
+    <string name="nav_back">戻る</string>
+    <string name="nav_done">完了</string>
+    <string name="nav_start">はじめる</string>
+
+    <!-- Screen 1: welcome -->
+    <string name="welcome_title">Nutrition Bridge</string>
+    <string name="welcome_body">AI がフォルダに置いた食事データを、自動で Health Connect に取り込むアプリです。\n\n設定は2ステップだけです。終われば、あとはアプリを開く必要はありません。取り込みは約15分ごとに行われます。</string>
+
+    <!-- Screen 2: Health Connect permission -->
+    <string name="hc_title">Health Connect への書き込み</string>
+    <string name="hc_body">食事データを Health Connect に書くための許可です。読み取りは求めません。</string>
+    <string name="hc_button">許可する</string>
+    <string name="hc_done">許可済みです</string>
+    <string name="hc_denied">まだ許可されていません。もう一度お試しください。何度も画面が出ない場合は、下のボタンから Health Connect の設定で許可できます。</string>
+    <string name="hc_open_settings">Health Connect の設定を開く</string>
+    <string name="hc_update_title">Health Connect の更新が必要です</string>
+    <string name="hc_update_body">この端末の Health Connect が古いため、そのままでは書き込めません。更新してから、もう一度お試しください。</string>
+    <string name="hc_update_button">Health Connect を更新する</string>
+    <string name="hc_unavailable_title">Health Connect が使えません</string>
+    <string name="hc_unavailable_body">この端末では Health Connect が見つかりませんでした（未インストール、または無効になっています）。</string>
+    <string name="hc_open_button">Health Connect を開く</string>
+
+    <!-- Screen 3: relay folder (SAF) -->
+    <string name="folder_title">取り込みフォルダを選ぶ</string>
+    <string name="folder_body">AI が食事データを置く「NutritionBridge」フォルダを選んでください。Google Drive の中でも、この端末の中でもかまいません。\n\nフォルダの中に inbox と processed がなければ、自動で作ります。Google へのサインインは不要で、このアプリがあなたのフォルダ以外にアクセスすることはありません。</string>
+    <string name="folder_button">フォルダを選ぶ</string>
+    <string name="folder_change">取り込みフォルダを変更</string>
+    <string name="folder_done">選択済み: %1$s</string>
+    <string name="folder_none">未選択</string>
+    <string name="folder_failed">フォルダを使えませんでした: %1$s</string>
+
+    <!-- Screen 3: Google sign-in -->
+
+    <!-- Screen 4 / home: status + history -->
+    <string name="home_title">設定が完了しました</string>
+    <string name="home_body">取り込みは約15分ごとに自動で行われます。このアプリを開く必要はありません。</string>
+    <string name="status_title">状態</string>
+    <string name="status_ready">設定が完了しています</string>
+    <string name="status_not_ready">設定が終わっていません</string>
+    <string name="sync_button">今すぐ取り込む</string>
+    <string name="syncing">取り込み中…</string>
+    <string name="last_result_title">前回の取り込み</string>
+    <string name="last_result_none">まだ取り込んでいません</string>
+    <string name="result_imported">%1$d 件を取り込みました</string>
+    <string name="result_skipped">%1$d 件は処理済みのためスキップ</string>
+    <string name="result_rejected">%1$d 件は取り込めませんでした: %2$s</string>
+    <string name="result_failed">取り込みに失敗しました: %1$s</string>
+
+    <string name="history_title">取り込み履歴</string>
+    <string name="history_empty">履歴はまだありません</string>
+    <string name="history_item">%1$s\n%2$s</string>
+    <string name="undo_button">取り消す</string>
+    <string name="undo_done">取り消しました</string>
+    <string name="undo_failed">取り消しに失敗しました</string>
+
+    <string name="diag_title">診断ログ</string>
+    <string name="diag_empty">記録された問題はありません</string>
+    <string name="diag_insert_failed">書き込みに失敗しました</string>
+    <string name="diag_permission_missing">書き込み許可がありませんでした</string>
+    <string name="diag_validation_failed">形式が不正なファイルがありました</string>
+    <string name="diag_reauth_required">Drive の再認可が必要です</string>
+    <string name="diag_item">%1$s\n%2$s</string>
+
+    <!-- SAF fallback screen -->
+
+    <!-- Notifications -->
+    <string name="notif_channel_name">取り込みの問題</string>
+    <string name="notif_title">Nutrition Bridge: 取り込みの問題</string>
+    <string name="notif_folder_required">取り込みフォルダが未選択です。アプリを開いてフォルダを選んでください。</string>
+    <string name="notif_permission_required">Health Connect への書き込み許可が必要です。アプリを開いて許可してください。</string>
+    <string name="notif_failed">取り込みに失敗しました: %1$s</string>
+    <string name="notif_move_failed">処理済みフォルダへ移動できませんでした: %1$s</string>
+</resources>
