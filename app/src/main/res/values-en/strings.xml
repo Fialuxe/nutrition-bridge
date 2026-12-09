@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Nutrition Bridge</string>
+
+    <!-- Common navigation -->
+    <string name="nav_next">Next</string>
+    <string name="nav_back">Back</string>
+    <string name="nav_done">Done</string>
+    <string name="nav_start">Get started</string>
+
+    <!-- Screen 1: welcome -->
+    <string name="welcome_title">Nutrition Bridge</string>
+    <string name="welcome_body">This app imports the meal data your AI places in a folder into Health Connect, automatically.\n\nSetup is just two steps. After that you never need to open this app again — imports run about every 15 minutes.</string>
+
+    <!-- Screen 2: Health Connect permission -->
+    <string name="hc_title">Write to Health Connect</string>
+    <string name="hc_body">This permission lets the app write meal data to Health Connect. Read access is not requested.</string>
+    <string name="hc_button">Allow</string>
+    <string name="hc_done">Allowed</string>
+    <string name="hc_denied">Not allowed yet. Please try again. If the permission screen no longer appears, use the button below to allow it from Health Connect settings.</string>
+    <string name="hc_open_settings">Open Health Connect settings</string>
+    <string name="hc_update_title">Health Connect needs an update</string>
+    <string name="hc_update_body">The Health Connect on this device is too old to write to. Update it, then try again.</string>
+    <string name="hc_update_button">Update Health Connect</string>
+    <string name="hc_unavailable_title">Health Connect is not available</string>
+    <string name="hc_unavailable_body">Health Connect was not found on this device (not installed, or disabled).</string>
+    <string name="hc_open_button">Open Health Connect</string>
+
+    <!-- Screen 3: relay folder (SAF) -->
+    <string name="folder_title">Pick the relay folder</string>
+    <string name="folder_body">Pick the “NutritionBridge” folder your AI places meal data in. It can live in Google Drive or on this device.\n\nIf the folder has no inbox and processed subfolders, the app creates them. No Google sign-in is needed, and the app cannot access anything outside the folder you pick.</string>
+    <string name="folder_button">Pick folder</string>
+    <string name="folder_change">Change relay folder</string>
+    <string name="folder_done">Picked: %1$s</string>
+    <string name="folder_none">Not picked yet</string>
+    <string name="folder_failed">Could not use that folder: %1$s</string>
+
+    <!-- Screen 3: Google sign-in -->
+
+    <!-- Screen 4 / home: status + history -->
+    <string name="home_title">Setup is complete</string>
+    <string name="home_body">Imports run automatically about every 15 minutes. You do not need to open this app.</string>
+    <string name="status_title">Status</string>
+    <string name="status_ready">Setup is complete</string>
+    <string name="status_not_ready">Setup is not finished yet</string>
+    <string name="sync_button">Import now</string>
+    <string name="syncing">Importing…</string>
+    <string name="last_result_title">Last import</string>
+    <string name="last_result_none">Nothing imported yet</string>
+    <string name="result_imported">Imported %1$d entries</string>
+    <string name="result_skipped">Skipped %1$d already-processed entries</string>
+    <string name="result_rejected">%1$d files could not be imported: %2$s</string>
+    <string name="result_failed">Import failed: %1$s</string>
+
+    <string name="history_title">Import history</string>
+    <string name="history_empty">No history yet</string>
+    <string name="history_item">%1$s\n%2$s</string>
+    <string name="undo_button">Undo</string>
+    <string name="undo_done">Undone</string>
+    <string name="undo_failed">Undo failed</string>
+
+    <string name="diag_title">Diagnostics</string>
+    <string name="diag_empty">No problems recorded</string>
+    <string name="diag_insert_failed">A write to Health Connect failed</string>
+    <string name="diag_permission_missing">The write permission was missing</string>
+    <string name="diag_validation_failed">A file failed validation</string>
+    <string name="diag_reauth_required">Drive re-authorization is required</string>
+    <string name="diag_item">%1$s\n%2$s</string>
+
+    <!-- SAF fallback screen -->
+
+    <!-- Notifications -->
+    <string name="notif_channel_name">Import problems</string>
+    <string name="notif_title">Nutrition Bridge: import problem</string>
+    <string name="notif_folder_required">No relay folder is picked yet. Open the app and pick the folder.</string>
+    <string name="notif_permission_required">Health Connect write permission is needed. Open the app and allow it.</string>
+    <string name="notif_failed">Import failed: %1$s</string>
+    <string name="notif_move_failed">Could not move to the processed folder: %1$s</string>
+</resources>
