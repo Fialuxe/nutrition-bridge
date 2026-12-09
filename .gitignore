@@ -1,0 +1,16 @@
+# Secrets — never commit
+.secrets/
+.secrets.env
+*.keystore
+
+# Build outputs
+*.apk
+app/build/
+.gradle/
+local.properties
+
+# Working folders (personal data / in-flight files)
+outbox/
+sample-inbox/
+
+.kotlin/
